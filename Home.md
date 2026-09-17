@@ -8,5 +8,12 @@ The Iron Range produces the taconite that makes armor and weapons. This terrain 
 
 Opposing forces have waged war to control the bvast resources of the Iron Range. FIA resistance fighters are secretly planing and executing missions to overthrow the oppressive government and take back control of the area.
 
+### Challenges
+* A very large terrain 272.25Km Sq to secure and transport supplies and troops
+* Finding military equipment and supplies
+* Shops (stores) are almost completely destroyed and are rare
+* Checkpoints are located in key locations like: Highway junctions and exit ramps to major cities
+* Mine entrances are heavily guarded and each mine site has multiple military bases
+* Major cities contain several districts (objectives)
 
 <img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/0997a99d-6f80-44c6-88fc-d8651511e84f" />
