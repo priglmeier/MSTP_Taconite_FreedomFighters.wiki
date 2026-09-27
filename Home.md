@@ -17,3 +17,5 @@ Opposing forces have waged war to control the vast resources of the Iron Range. 
 * Major cities contain several districts (objectives)
 
 <img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/0997a99d-6f80-44c6-88fc-d8651511e84f" />
+
+https://reforger.armaplatform.com/workshop/6A3AE53AB0F59D51-MSTP_Taconite_FreedomFighters
